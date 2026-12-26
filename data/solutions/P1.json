@@ -1,0 +1,20 @@
+{
+  "name": "P1",
+  "scenario": "VRE-000",
+  "role": "FS-D",
+  "joint": false,
+  "target": 1e-06,
+  "LB": 342743608.8642547,
+  "UB": 342743885.313294,
+  "gap": 8.065761378287438e-07,
+  "iterations": 1,
+  "initial_blocks": 0,
+  "status": "OPTIMAL",
+  "sha256": "54c88e23541937d2ead483d4290e6cba2c0e258ed1d3c0e503c19d5ad550b224",
+  "rows": 127833,
+  "variables": 33685,
+  "threads": 4,
+  "seed": 42,
+  "binaries": 566,
+  "seconds": 4.599189666012535
+}

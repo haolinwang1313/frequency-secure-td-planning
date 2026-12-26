@@ -1,0 +1,20 @@
+{
+  "name": "P4",
+  "scenario": "VRE-020",
+  "role": "J-FS-D",
+  "joint": true,
+  "target": 0.0005,
+  "LB": 273594755.18756545,
+  "UB": 273730302.5098871,
+  "gap": 0.0004951856666170799,
+  "iterations": 1,
+  "initial_blocks": 1,
+  "status": "OPTIMAL",
+  "sha256": "174d38da58cf5d0a66f5371859aea110b7a9741962984ded595adf353925f1a9",
+  "rows": 138296,
+  "variables": 37055,
+  "threads": 4,
+  "seed": 42,
+  "binaries": 2112,
+  "seconds": 305.0593010839948
+}

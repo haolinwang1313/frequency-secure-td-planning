@@ -1,0 +1,20 @@
+{
+  "name": "dispatch",
+  "scenario": "VRE-020",
+  "role": "FS-D",
+  "joint": false,
+  "target": 0.0001,
+  "LB": 6.197169220242231,
+  "UB": 6.197169220242232,
+  "gap": 1.433200205021041e-16,
+  "iterations": 1,
+  "initial_blocks": 0,
+  "status": "OPTIMAL",
+  "sha256": "18f050ea85d56bd5ff187d60004d73af28a824243f2e6719d0f4af246ed2ee08",
+  "rows": 127838,
+  "variables": 33689,
+  "threads": 3,
+  "seed": 42,
+  "binaries": 566,
+  "seconds": 0.9793532500043511
+}

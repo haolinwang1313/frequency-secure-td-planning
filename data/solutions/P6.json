@@ -1,0 +1,20 @@
+{
+  "name": "P6",
+  "scenario": "VRE-060",
+  "role": "J-FS-D",
+  "joint": true,
+  "target": 0.0005,
+  "LB": 241712091.31474963,
+  "UB": 241832728.0630894,
+  "gap": 0.0004988437640595134,
+  "iterations": 1,
+  "initial_blocks": 1,
+  "status": "OPTIMAL",
+  "sha256": "aea3905e2628178f81cebe8d05622a7063d8ce1d1b653678e6d49089738125bd",
+  "rows": 138296,
+  "variables": 37055,
+  "threads": 4,
+  "seed": 42,
+  "binaries": 2112,
+  "seconds": 115.10252812498948
+}

@@ -1,0 +1,19 @@
+{
+  "name": "P1",
+  "scenario": "VRE-000",
+  "role": "FS-D",
+  "stage": 8,
+  "joint": false,
+  "hours": 1,
+  "credit": false,
+  "grid_step": 2.5,
+  "target": 1e-06,
+  "rocof": 0.25,
+  "nadir": 0.5,
+  "held": 0.2,
+  "hold_min": 15,
+  "power_max": 400,
+  "energy_max": 100,
+  "separate": false,
+  "inertia_price": 128139.71
+}

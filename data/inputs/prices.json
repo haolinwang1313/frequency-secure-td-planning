@@ -1,0 +1,42 @@
+{
+  "FHK": {
+    "reference": "HoustonKemp (2024), tables A2.2 and A2.3, pp. 54-56",
+    "Transgrid": {
+      "converted_USD": 115168.25,
+      "MVA": 250,
+      "million_AUD": 98,
+      "MWs": 1250,
+      "annual_AUD_per_MWs": 6801
+    },
+    "Powerlink": {
+      "MVA": 200,
+      "million_AUD": 135,
+      "MWs": 1200,
+      "annual_AUD_per_MWs": 9705
+    },
+    "ElectraNet": {
+      "MVA": 125,
+      "million_AUD": 80,
+      "MWs": 1125,
+      "annual_AUD_per_MWs": 6196
+    },
+    "reported_mean": 7567,
+    "flywheel_million_AUD": 2,
+    "flywheel_MWs": 1000,
+    "package_life": 40,
+    "annual_fixed_fraction": 0.01
+  },
+  "study": {
+    "assumed_H_s": 3.5,
+    "bare_life": 30,
+    "discount": 0.07,
+    "relaxed_nadir_Hz": 0.8
+  },
+  "FFX": {
+    "USD_per_AUD": 0.6597
+  },
+  "FCPI": {
+    "Dec2024": 315.605,
+    "Dec2025": 324.054
+  }
+}

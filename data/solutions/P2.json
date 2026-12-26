@@ -1,0 +1,20 @@
+{
+  "name": "P2",
+  "scenario": "VRE-000",
+  "role": "J-FS-D",
+  "joint": true,
+  "target": 0.0005,
+  "LB": 336644196.7310019,
+  "UB": 336807902.1768608,
+  "gap": 0.00048604989610051547,
+  "iterations": 1,
+  "initial_blocks": 1,
+  "status": "OPTIMAL",
+  "sha256": "11ceb430eafc9d65e175407082a5e7292269f6a80b413f1ca188d8415720d2ff",
+  "rows": 138296,
+  "variables": 37055,
+  "threads": 4,
+  "seed": 42,
+  "binaries": 2112,
+  "seconds": 32.83326545901946
+}

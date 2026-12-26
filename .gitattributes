@@ -1,0 +1,5 @@
+data/inputs/** -text
+data/solutions/** -text
+*.gz binary
+*.npz binary
+*.csv text eol=lf

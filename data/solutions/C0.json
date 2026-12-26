@@ -1,0 +1,20 @@
+{
+  "name": "C0",
+  "scenario": "VRE-020",
+  "role": "FS-D",
+  "joint": false,
+  "target": 1e-06,
+  "LB": 432001029.92214036,
+  "UB": 432001457.68756,
+  "gap": 9.901943895091555e-07,
+  "iterations": 1,
+  "initial_blocks": 0,
+  "status": "OPTIMAL",
+  "sha256": "cb069381590d1aab868a8ff5c38f459ab5c0155ac4a3f7c073d186878a4ee81a",
+  "rows": 127833,
+  "variables": 33685,
+  "threads": 4,
+  "seed": 42,
+  "binaries": 566,
+  "seconds": 6.174070209002821
+}

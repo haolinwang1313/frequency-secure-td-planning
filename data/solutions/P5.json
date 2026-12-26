@@ -1,0 +1,20 @@
+{
+  "name": "P5",
+  "scenario": "VRE-060",
+  "role": "FS-D",
+  "joint": false,
+  "target": 1e-06,
+  "LB": 295765649.1751157,
+  "UB": 295765941.34552145,
+  "gap": 9.878433075030274e-07,
+  "iterations": 1,
+  "initial_blocks": 0,
+  "status": "OPTIMAL",
+  "sha256": "e625730e6519844481d1e67d38523c7440d18c9b03b89b745b43ba6a358339c7",
+  "rows": 127833,
+  "variables": 33685,
+  "threads": 4,
+  "seed": 42,
+  "binaries": 566,
+  "seconds": 28.437877209013095
+}

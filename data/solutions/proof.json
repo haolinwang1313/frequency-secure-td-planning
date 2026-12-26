@@ -1,0 +1,20 @@
+{
+  "name": "proof",
+  "scenario": "VRE-020",
+  "role": "FS-D",
+  "joint": false,
+  "target": 0.0001,
+  "LB": 4.340409256431949,
+  "UB": 4.34070801903974,
+  "gap": 6.88280820733804e-05,
+  "iterations": 1,
+  "initial_blocks": 0,
+  "status": "OPTIMAL",
+  "sha256": "04caf38aebfe55a1d07260dc894fddb5b15ee6dc288f85e3d235903580b76e83",
+  "rows": 128734,
+  "variables": 33689,
+  "threads": 2,
+  "seed": 42,
+  "binaries": 566,
+  "seconds": 351.9181094589876
+}

@@ -1,0 +1,20 @@
+{
+  "name": "C4",
+  "scenario": "VRE-020",
+  "role": "FS-D",
+  "joint": false,
+  "target": 1e-06,
+  "LB": 431999333.38543344,
+  "UB": 431999462.30843407,
+  "gap": 2.984332432841539e-07,
+  "iterations": 1,
+  "initial_blocks": 0,
+  "status": "OPTIMAL",
+  "sha256": "748c5010ce98ddcb41381ede581345ee5f885eb23120b3f80a9922f946c9a29c",
+  "rows": 125881,
+  "variables": 33205,
+  "threads": 4,
+  "seed": 42,
+  "binaries": 558,
+  "seconds": 5.852591292001307
+}

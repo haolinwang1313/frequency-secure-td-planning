@@ -1,0 +1,20 @@
+{
+  "name": "C2",
+  "scenario": "VRE-020",
+  "role": "FS-D",
+  "joint": false,
+  "target": 1e-06,
+  "LB": 429063001.87861377,
+  "UB": 429063222.194946,
+  "gap": 5.134822115350868e-07,
+  "iterations": 1,
+  "initial_blocks": 0,
+  "status": "OPTIMAL",
+  "sha256": "212f3fbf31580e5a401330ec89c24550ac219327501f786a0492a67e37bbeac0",
+  "rows": 127833,
+  "variables": 33685,
+  "threads": 4,
+  "seed": 42,
+  "binaries": 566,
+  "seconds": 5.900440458004596
+}
